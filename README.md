@@ -1,2 +1,2 @@
-# APICloudHackathon
-DevNetwork [API + Cloud + Data] Hackathon 2025
+# AWSAIAgentGlobalHackathon
+AWS AI Agent Global Hackathon
